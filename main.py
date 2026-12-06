@@ -8,10 +8,16 @@ LINE = (
 )
 
 
+MAX_CHARS = 280
+
+
 def main() -> None:
+    line = LINE.strip()
+    if not 1 <= len(line) <= MAX_CHARS:
+        raise ValueError(f"entry must be 1-{MAX_CHARS} characters, got {len(line)}")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(LINE)
+        f.write(line)
 
 
 if __name__ == "__main__":
