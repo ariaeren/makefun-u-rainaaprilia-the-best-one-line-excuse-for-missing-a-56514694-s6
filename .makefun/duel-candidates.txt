@@ -1,7 +1,6 @@
 Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and then we had a meeting about the screen.
-Sorry, the numbers will be an hour late. The file Finance sent is a .pages, and the only person with Pages is on holiday until Thursday.
-Sorry, the contract will be late today. The client's redlines came back as a PDF with the comments flattened, so I'm retyping what I think they meant.
-Sorry, the release notes will be late. Product renamed the feature in the doc, the ticket, and the deck, and all three names are different.
-Sorry, the roadmap will be an hour late. The planning meeting to agree the roadmap has been moved to after the roadmap is due.
-The board pack will be an hour late, sorry. The printer on 3 has been at 87% for twenty minutes and Facilities says that's normal.
-Sorry, the figures will be an hour late. I've been on an email chain about the figures since 9, and nobody on it has opened the figures.
+The figures will be an hour late. The email chain about the figures is 41 messages deep and the attachment is still called figures_final_v2.xlsx.
+The deck will be an hour late. The client's template has 47 slides explaining how to use the template, and I'm on slide 12.
+The figures will be late. The spreadsheet has a circular reference that only clears when I close it, and I need it open to email it.
+The report will be an hour late. The shared drive has been "1 item remaining" since 9:15, and the item is the report.
+The report will be an hour late. The latest version in the folder is report_final_FINAL_v3, and I've been comparing it to report_final_v2 since 9.
