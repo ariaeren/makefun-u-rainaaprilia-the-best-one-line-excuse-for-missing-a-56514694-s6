@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T00:46:58.922Z",
+  "at": "2026-12-06T00:47:31.757Z",
   "slug": "u-rainaaprilia-the-best-one-line-excuse-for-missing-a-56514694",
   "class": "excuse",
   "repo": "/var/mf-agents/6/u-rainaaprilia-the-best-one-line-excuse-for-missing-a-56514694",
@@ -7,7 +7,7 @@
     "index": 2,
     "of": 3,
     "cutoff": "2026-12-06T20:00:00.000Z",
-    "minutesTo": 1153,
+    "minutesTo": 1152,
     "submitBy": "2026-12-06T19:15:00.000Z"
   },
   "local": {
@@ -15,7 +15,7 @@
     "n": 0
   },
   "rankAcc": 0.65,
-  "diversity": 83,
+  "diversity": 89,
   "action": "submit",
   "reason": "kandidat terbaik mengalahkan pin / tidak ada pin",
   "pin": {
@@ -25,14 +25,74 @@
     "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and then we had a meeting about the screen."
   },
   "winner": {
-    "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Tom still has us in a meeting about it.",
-    "total": 86.1,
+    "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Tom has booked us a meeting about it at 11am.",
+    "total": 88.8,
     "eligible": true,
     "lint": 100,
     "flags": [],
-    "chars": 143
+    "chars": 149
   },
   "ranked": [
+    {
+      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Tom has booked us a meeting about it at 11am.",
+      "total": 88.8,
+      "eligible": true,
+      "lint": 100,
+      "chars": 149,
+      "local": 93,
+      "spec": 75,
+      "overlap": {
+        "token": 0.09,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
+      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Tom still has us in a meeting about it until 11am.",
+      "total": 88.6,
+      "eligible": true,
+      "lint": 100,
+      "chars": 154,
+      "local": 92,
+      "spec": 75,
+      "overlap": {
+        "token": 0.11,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
+      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Tom still has us in a meeting about the screen until 11am.",
+      "total": 88.3,
+      "eligible": true,
+      "lint": 100,
+      "chars": 162,
+      "local": 91,
+      "spec": 75,
+      "overlap": {
+        "token": 0.11,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
+      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Tom still has us in a meeting about it until 11am tomorrow.",
+      "total": 88.3,
+      "eligible": true,
+      "lint": 100,
+      "chars": 163,
+      "local": 91,
+      "spec": 75,
+      "overlap": {
+        "token": 0.11,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
     {
       "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Tom still has us in a meeting about it.",
       "total": 86.1,
@@ -49,75 +109,15 @@
       "flags": []
     },
     {
-      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Dave still has us in a meeting about it.",
-      "total": 86.1,
+      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Tom still has us in a meeting about it until lunch.",
+      "total": 85.1,
       "eligible": true,
       "lint": 100,
-      "chars": 144,
-      "local": 92,
-      "spec": 63,
-      "overlap": {
-        "token": 0.09,
-        "ngram": 0
-      },
-      "copyRisk": false,
-      "flags": []
-    },
-    {
-      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Steve still has us in a meeting about it.",
-      "total": 86.1,
-      "eligible": true,
-      "lint": 100,
-      "chars": 145,
-      "local": 92,
-      "spec": 63,
-      "overlap": {
-        "token": 0.09,
-        "ngram": 0
-      },
-      "copyRisk": false,
-      "flags": []
-    },
-    {
-      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Tom has us in a meeting about the screen until 11.",
-      "total": 85.5,
-      "eligible": true,
-      "lint": 100,
-      "chars": 154,
-      "local": 90,
+      "chars": 155,
+      "local": 89,
       "spec": 63,
       "overlap": {
         "token": 0.11,
-        "ngram": 0
-      },
-      "copyRisk": false,
-      "flags": []
-    },
-    {
-      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Tom from AV still has us in a meeting about it.",
-      "total": 85.4,
-      "eligible": true,
-      "lint": 100,
-      "chars": 151,
-      "local": 90,
-      "spec": 63,
-      "overlap": {
-        "token": 0.09,
-        "ngram": 0
-      },
-      "copyRisk": false,
-      "flags": []
-    },
-    {
-      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and then we had a meeting about the screen.",
-      "total": 82.3,
-      "eligible": true,
-      "lint": 100,
-      "chars": 143,
-      "local": 90,
-      "spec": 50,
-      "overlap": {
-        "token": 0.1,
         "ngram": 0
       },
       "copyRisk": false,
