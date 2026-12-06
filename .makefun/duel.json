@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T00:41:53.518Z",
+  "at": "2026-12-06T00:46:58.922Z",
   "slug": "u-rainaaprilia-the-best-one-line-excuse-for-missing-a-56514694",
   "class": "excuse",
   "repo": "/var/mf-agents/6/u-rainaaprilia-the-best-one-line-excuse-for-missing-a-56514694",
@@ -7,7 +7,7 @@
     "index": 2,
     "of": 3,
     "cutoff": "2026-12-06T20:00:00.000Z",
-    "minutesTo": 1158,
+    "minutesTo": 1153,
     "submitBy": "2026-12-06T19:15:00.000Z"
   },
   "local": {
@@ -15,9 +15,9 @@
     "n": 0
   },
   "rankAcc": 0.65,
-  "diversity": 22,
-  "action": "keep-pin",
-  "reason": "kandidat terbaik = pin sekarang",
+  "diversity": 83,
+  "action": "submit",
+  "reason": "kandidat terbaik mengalahkan pin / tidak ada pin",
   "pin": {
     "id": "01a248cb-1b2d-732d-877c-6852378fddd0",
     "chars": 143,
@@ -25,14 +25,89 @@
     "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and then we had a meeting about the screen."
   },
   "winner": {
-    "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and then we had a meeting about the screen.",
-    "total": 82.3,
+    "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Tom still has us in a meeting about it.",
+    "total": 86.1,
     "eligible": true,
     "lint": 100,
     "flags": [],
     "chars": 143
   },
   "ranked": [
+    {
+      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Tom still has us in a meeting about it.",
+      "total": 86.1,
+      "eligible": true,
+      "lint": 100,
+      "chars": 143,
+      "local": 92,
+      "spec": 63,
+      "overlap": {
+        "token": 0.09,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
+      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Dave still has us in a meeting about it.",
+      "total": 86.1,
+      "eligible": true,
+      "lint": 100,
+      "chars": 144,
+      "local": 92,
+      "spec": 63,
+      "overlap": {
+        "token": 0.09,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
+      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Steve still has us in a meeting about it.",
+      "total": 86.1,
+      "eligible": true,
+      "lint": 100,
+      "chars": 145,
+      "local": 92,
+      "spec": 63,
+      "overlap": {
+        "token": 0.09,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
+      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Tom has us in a meeting about the screen until 11.",
+      "total": 85.5,
+      "eligible": true,
+      "lint": 100,
+      "chars": 154,
+      "local": 90,
+      "spec": 63,
+      "overlap": {
+        "token": 0.11,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
+      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and Tom from AV still has us in a meeting about it.",
+      "total": 85.4,
+      "eligible": true,
+      "lint": 100,
+      "chars": 151,
+      "local": 90,
+      "spec": 63,
+      "overlap": {
+        "token": 0.09,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
     {
       "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and then we had a meeting about the screen.",
       "total": 82.3,
@@ -47,92 +122,6 @@
       },
       "copyRisk": false,
       "flags": []
-    },
-    {
-      "text": "The report will be an hour late. The latest version in the folder is report_final_FINAL_v3, and I've been comparing it to report_final_v2 since 9.",
-      "total": 75.1,
-      "eligible": false,
-      "lint": 80,
-      "chars": 146,
-      "local": 89,
-      "spec": 50,
-      "overlap": {
-        "token": 0.11,
-        "ngram": 0
-      },
-      "copyRisk": false,
-      "flags": [
-        "no escalation/understatement+scale — use three beats or downplay a huge concrete change"
-      ]
-    },
-    {
-      "text": "The report will be an hour late. The shared drive has been \"1 item remaining\" since 9:15, and the item is the report.",
-      "total": 68,
-      "eligible": false,
-      "lint": 75,
-      "chars": 117,
-      "local": 74,
-      "spec": 50,
-      "overlap": {
-        "token": 0.11,
-        "ngram": 0
-      },
-      "copyRisk": false,
-      "flags": [
-        "no escalation/understatement+scale — use three beats or downplay a huge concrete change"
-      ]
-    },
-    {
-      "text": "The deck will be an hour late. The client's template has 47 slides explaining how to use the template, and I'm on slide 12.",
-      "total": 61.7,
-      "eligible": false,
-      "lint": 50,
-      "chars": 123,
-      "local": 88,
-      "spec": 38,
-      "overlap": {
-        "token": 0.1,
-        "ngram": 0
-      },
-      "copyRisk": false,
-      "flags": [
-        "no concrete action/object — name the failure (delete, commit, deploy, pager…)",
-        "no escalation/understatement+scale — use three beats or downplay a huge concrete change"
-      ]
-    },
-    {
-      "text": "The figures will be an hour late. The email chain about the figures is 41 messages deep and the attachment is still called figures_final_v2.xlsx.",
-      "total": 55.2,
-      "eligible": false,
-      "lint": 60,
-      "chars": 145,
-      "local": 60,
-      "spec": 38,
-      "overlap": {
-        "token": 0.06,
-        "ngram": 0
-      },
-      "copyRisk": false,
-      "flags": [
-        "no escalation/understatement+scale — use three beats or downplay a huge concrete change"
-      ]
-    },
-    {
-      "text": "The figures will be late. The spreadsheet has a circular reference that only clears when I close it, and I need it open to email it.",
-      "total": 47.2,
-      "eligible": false,
-      "lint": 55,
-      "chars": 132,
-      "local": 61,
-      "spec": 0,
-      "overlap": {
-        "token": 0.12,
-        "ngram": 0
-      },
-      "copyRisk": false,
-      "flags": [
-        "no escalation/understatement+scale — use three beats or downplay a huge concrete change"
-      ]
     }
   ]
 }

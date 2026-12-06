@@ -4,7 +4,7 @@ import os
 # ordinary office detail that lands at the end and then stops.
 LINE = (
     "Sorry, the notes will be an hour late. The 9:30 ran over because the "
-    "screen in 4B wouldn't connect, and then we had a meeting about the screen."
+    "screen in 4B wouldn't connect, and Tom still has us in a meeting about it."
 )
 
 
