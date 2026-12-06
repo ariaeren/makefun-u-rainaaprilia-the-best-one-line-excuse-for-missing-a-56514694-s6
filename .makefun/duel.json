@@ -1,0 +1,140 @@
+{
+  "at": "2026-12-06T00:37:33.795Z",
+  "slug": "u-rainaaprilia-the-best-one-line-excuse-for-missing-a-56514694",
+  "class": "excuse",
+  "repo": "/var/mf-agents/6/u-rainaaprilia-the-best-one-line-excuse-for-missing-a-56514694",
+  "round": {
+    "index": 2,
+    "of": 3,
+    "cutoff": "2026-12-06T20:00:00.000Z",
+    "minutesTo": 1162,
+    "submitBy": "2026-12-06T19:15:00.000Z"
+  },
+  "local": {
+    "source": "class_profile",
+    "n": 0
+  },
+  "rankAcc": 0.65,
+  "diversity": 20,
+  "action": "submit",
+  "reason": "kandidat terbaik mengalahkan pin / tidak ada pin",
+  "pin": null,
+  "winner": {
+    "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and then we had a meeting about the screen.",
+    "total": 82.3,
+    "eligible": true,
+    "lint": 100,
+    "flags": [],
+    "chars": 143
+  },
+  "ranked": [
+    {
+      "text": "Sorry, the notes will be an hour late. The 9:30 ran over because the screen in 4B wouldn't connect, and then we had a meeting about the screen.",
+      "total": 82.3,
+      "eligible": true,
+      "lint": 100,
+      "chars": 143,
+      "local": 90,
+      "spec": 50,
+      "overlap": {
+        "token": 0.1,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
+      "text": "The board pack will be an hour late, sorry. The printer on 3 has been at 87% for twenty minutes and Facilities says that's normal.",
+      "total": 81.3,
+      "eligible": true,
+      "lint": 100,
+      "chars": 130,
+      "local": 77,
+      "spec": 63,
+      "overlap": {
+        "token": 0.19,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
+      "text": "Sorry, the figures will be an hour late. I've been on an email chain about the figures since 9, and nobody on it has opened the figures.",
+      "total": 79.3,
+      "eligible": true,
+      "lint": 100,
+      "chars": 136,
+      "local": 88,
+      "spec": 38,
+      "overlap": {
+        "token": 0.11,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
+      "text": "Sorry, the contract will be late today. The client's redlines came back as a PDF with the comments flattened, so I'm retyping what I think they meant.",
+      "total": 67.7,
+      "eligible": true,
+      "lint": 95,
+      "chars": 150,
+      "local": 73,
+      "spec": 13,
+      "overlap": {
+        "token": 0.05,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
+      "text": "Sorry, the numbers will be an hour late. The file Finance sent is a .pages, and the only person with Pages is on holiday until Thursday.",
+      "total": 61.1,
+      "eligible": true,
+      "lint": 90,
+      "chars": 136,
+      "local": 50,
+      "spec": 25,
+      "overlap": {
+        "token": 0.12,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
+      "text": "Sorry, the release notes will be late. Product renamed the feature in the doc, the ticket, and the deck, and all three names are different.",
+      "total": 50.2,
+      "eligible": false,
+      "lint": 80,
+      "chars": 139,
+      "local": 45,
+      "spec": 0,
+      "overlap": {
+        "token": 0.08,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": []
+    },
+    {
+      "text": "Sorry, the roadmap will be an hour late. The planning meeting to agree the roadmap has been moved to after the roadmap is due.",
+      "total": 29,
+      "eligible": false,
+      "lint": 20,
+      "chars": 126,
+      "local": 45,
+      "spec": 0,
+      "overlap": {
+        "token": 0.06,
+        "ngram": 0
+      },
+      "copyRisk": false,
+      "flags": [
+        "no concrete action/object — name the failure (delete, commit, deploy, pager…)",
+        "no escalation/understatement+scale — use three beats or downplay a huge concrete change"
+      ]
+    }
+  ]
+}
